@@ -66,65 +66,61 @@
 
 <section class="projects band" id="projects">
   <h2>Projects</h2>
-  <p>Games, food, fitness and fashion: choose what you'd enjoy working on.</p>
+  <p>Games, fitness, fashion and food: choose what you'd enjoy working on.</p>
 
-  <article class="open">
-    <div class="about">
-      <p class="status">Open for contributions</p>
-      <img src="assets/beadsleads.svg" alt="" width="400" height="312">
+  <div class="cards">
+    <article>
+      <img src="assets/beadsleads-icon.png" alt="" width="84" height="84">
       <h3>BeadsLeads</h3>
+      <p class="status">Game, open for contributions</p>
       <p>A strategy board game with three beads each and nine points. Play the CPU on three levels, or a friend on the same phone.</p>
-      <dl>
-        <div><dt>Made with</dt><dd>Kotlin and Jetpack Compose</dd></div>
-        <div><dt>Good for learning</dt><dd>Game logic, drawing and animation</dd></div>
-      </dl>
-      <p class="actions"><a class="button" href="#tasks">See its tasks</a><a class="button plain" href="https://github.com/KVRLabs/BeadsLeadsAndroid">Code</a><a class="button plain" href="https://kvrlabs.github.io/BeadsLeadsAndroid/">Website</a></p>
-    </div>
-    <div class="shots">
-      <img src="assets/night.png" alt="A game on the ice board at night" width="1080" height="1920" loading="lazy">
-      <img src="assets/learn.png" alt="The tutorial, played on the real board" width="1080" height="1920" loading="lazy">
-    </div>
-  </article>
+      <p><b>Made with</b> Kotlin and Jetpack Compose</p>
+      <p><b>Good for learning</b> Game logic, drawing and animation</p>
+      <p class="links"><a href="#tasks">See its tasks</a><a href="https://github.com/KVRLabs/BeadsLeadsAndroid">Code</a><a href="https://kvrlabs.github.io/BeadsLeadsAndroid/">Website</a></p>
+    </article>
+    <article>
+      <img src="assets/gainy.svg" alt="" width="84" height="84">
+      <h3>Gainy</h3>
+      <p class="status">App, open for contributions</p>
+      <p>Log workouts, follow your personal records, and ask an AI assistant about training. Your workout log stays on your phone.</p>
+      <p><b>Made with</b> Kotlin, Jetpack Compose and Gemini</p>
+      <p><b>Good for learning</b> Timers, navigation and AI features</p>
+      <p class="links"><a href="#tasks">See its tasks</a><a href="https://github.com/KVRLabs/gainy">Code</a></p>
+    </article>
+    <article>
+      <img src="assets/tryout.svg" alt="" width="84" height="84">
+      <h3>TryOut</h3>
+      <p class="status">App, early prototype</p>
+      <p>The idea: see how clothes look on you before you put them on, with the help of AI. Planned for Android, iOS and the web.</p>
+      <p><b>Made with</b> Kotlin Multiplatform and Ktor</p>
+      <p><b>Good for learning</b> Sharing code between platforms</p>
+      <p class="links"><span>The code is not public yet</span></p>
+    </article>
+  </div>
 
-  <h3 class="next">Joining KVR Lab next</h3>
-  <div class="joining">
+  <h3 class="next">What comes next</h3>
+  <div class="cards">
     <article>
       <img src="assets/easy-kitchen.png" alt="" width="84" height="84">
       <h4>Easy Kitchen</h4>
       <p>Find recipes, match them to what's in your pantry, and ask an AI chef.</p>
       <p><b>Made with</b> Kotlin, Compose, Ktor, Room and Koin</p>
       <p><b>Good for learning</b> Networking and offline data</p>
-      <a href="https://github.com/KvRae/Easy-Kitchen-Compose">Read the code</a>
-    </article>
-    <article>
-      <img src="assets/gainy.svg" alt="" width="84" height="84">
-      <h4>Gainy</h4>
-      <p>Log workouts, follow your personal records, and keep the data on your phone.</p>
-      <p><b>Made with</b> Kotlin, Compose and Gemini</p>
-      <p><b>Good for learning</b> Timers, navigation and AI features</p>
-      <a href="https://github.com/KvRae/gainy">Read the code</a>
-    </article>
-    <article>
-      <img src="assets/tryout.svg" alt="" width="84" height="84">
-      <h4>TryOut</h4>
-      <p>See how clothes look on you before you put them on, with the help of AI.</p>
-      <p><b>Made with</b> Kotlin Multiplatform</p>
-      <p><b>Good for learning</b> Sharing code between platforms</p>
-      <span>Code opens when it joins</span>
+      <p class="links"><a href="https://github.com/KvRae/Easy-Kitchen-Compose">Read the code</a></p>
     </article>
     <article>
       <img src="assets/mark.svg" alt="" width="84" height="84">
-      <h4>More board games</h4>
-      <p>BeadsLeads is the first. Know a board game from your family or your country that belongs on a phone?</p>
+      <h4>Your idea</h4>
+      <p>A board game from your family or your country, or an app you wish you had: tell us what belongs on a phone.</p>
       <p><b>Good for learning</b> Starting a project from nothing</p>
-      <a href="https://github.com/KVRLabs/.github/issues/new?title=Game+idea%3A+&amp;body=**The+game+and+its+rules%3A**%0A%0A**Why+it+would+be+fun+on+a+phone%3A**%0A">Suggest a game</a>
+      <p class="links"><a href="https://github.com/KVRLabs/.github/issues/new?title=Idea%3A+&amp;body=**The+app+or+game%3A**%0A%0A**Why+it+would+be+good+on+a+phone%3A**%0A">Suggest an app or a game</a></p>
     </article>
   </div>
 </section>
 
 <section class="tasks band" id="tasks">
   <h2>Choose a first task</h2>
-  <p>The first tasks are for BeadsLeads, and each app brings its own when it joins. Starting one opens an issue on GitHub with the details filled in, so others know you are on it. You need a free GitHub account.</p>
+  <p>Each task says which app or game it belongs to. Starting one opens an issue on GitHub with the details filled in, so others know you are on it. You need a free GitHub account.</p>
   <div class="filter" role="group" aria-label="Show tasks for">
     <button type="button" data-level="all" aria-pressed="true">All tasks</button>
     <button type="button" data-level="none" aria-pressed="false">I don't code yet</button>
@@ -132,23 +128,23 @@
     <button type="button" data-level="android" aria-pressed="false">I've built an Android app</button>
   </div>
   <ul id="list" aria-live="polite"></ul>
-  <noscript><p><a href="https://github.com/KVRLabs/BeadsLeadsAndroid/issues">See the issues on GitHub</a></p></noscript>
+  <noscript><p>See the issues on GitHub for <a href="https://github.com/KVRLabs/BeadsLeadsAndroid/issues">BeadsLeads</a> and <a href="https://github.com/KVRLabs/gainy/issues">Gainy</a>.</p></noscript>
 </section>
 
 <section class="steps band" id="steps">
   <h2>From your fork to the app</h2>
   <ol>
     <li><h3>Say what you'll do</h3><p>Open an issue from the tasks above, or comment on one that is already there.</p></li>
-    <li><h3>Make your own copy</h3><p>Fork the project on GitHub. Untick "Copy the main branch only", so you also get <code>develop</code>, where new work starts.</p></li>
-    <li><h3>Get it running</h3><p>Each project's README says what it needs. BeadsLeads takes Android Studio and JDK 21:</p>
+    <li><h3>Make your own copy</h3><p>Fork the project on GitHub. New work starts from <code>develop</code> in BeadsLeads, so untick "Copy the main branch only" there. In Gainy it starts from <code>main</code>.</p></li>
+    <li><h3>Get it running</h3><p>Each project's README says what it needs. For BeadsLeads, with Android Studio and JDK 21:</p>
 <pre tabindex="0"><code>git clone https://github.com/YOUR-NAME/BeadsLeadsAndroid.git
 cd BeadsLeadsAndroid
 git switch develop
 git switch -c my-first-change
-./gradlew :app:installDebug</code></pre></li>
-    <li><h3>Change it and test it</h3><p>Keep it to one small change. Run the tests before you send it:</p>
-<pre tabindex="0"><code>./gradlew :domain:test testDebugUnitTest</code></pre></li>
-    <li><h3>Open a pull request</h3><p>Send it to <code>develop</code>. Say what changed and why, and add a screenshot if it can be seen.</p></li>
+./gradlew :app:installDebug</code></pre><p>For Gainy, clone <code>gainy</code> and skip the <code>develop</code> line. Only its AI assistant needs a Gemini API key.</p></li>
+    <li><h3>Change it and test it</h3><p>Keep it to one small change. Run the tests before you send it. In BeadsLeads:</p>
+<pre tabindex="0"><code>./gradlew :domain:test testDebugUnitTest</code></pre><p>In Gainy, use <code>./gradlew testDebugUnitTest</code>.</p></li>
+    <li><h3>Open a pull request</h3><p>Send it to the branch you started from. Say what changed and why, and add a screenshot if it can be seen.</p></li>
     <li><h3>Talk it through</h3><p>Review comments are about the code, not about you. Once merged, your name stays in the project's history.</p></li>
   </ol>
 </section>
@@ -158,7 +154,7 @@ git switch -c my-first-change
   <div>
     <details open><summary>Do I need experience?</summary><p>No. Using an app and reporting what breaks is a contribution, and so is a translation. For code, knowing the basics of Kotlin is enough for the smaller tasks.</p></details>
     <details><summary>Do I need an Android phone?</summary><p>No. Android Studio has an emulator that runs the apps on Windows, macOS or Linux.</p></details>
-    <details><summary>Is there anything for iOS?</summary><p>Not yet. BeadsLeads, the project open today, is for Android. TryOut is made with Kotlin Multiplatform, which can share code with iOS.</p></details>
+    <details><summary>Is there anything for iOS?</summary><p>Not yet. BeadsLeads and Gainy, the projects open today, are for Android. TryOut is made with Kotlin Multiplatform and is planned for iOS too, but its code is not public yet.</p></details>
     <details><summary>Is it paid?</summary><p>No, this is volunteer open-source work. You get practice on a real codebase and public work you can show.</p></details>
     <details><summary>I'm stuck. Where do I ask?</summary><p>In your issue or pull request. Say what you tried and paste the error, so anyone can help.</p></details>
   </div>
@@ -168,7 +164,7 @@ git switch -c my-first-change
 <footer class="band">
   <img src="assets/wordmark.svg" alt="KVR Lab" width="302" height="60">
   <p>Open-source mobile apps and games, made in Tunisia.</p>
-  <nav aria-label="Footer"><a href="https://github.com/KVRLabs">GitHub</a><a href="https://github.com/KVRLabs/BeadsLeadsAndroid/issues">Issues</a><a href="https://kvrlabs.github.io/BeadsLeadsAndroid/privacy/">BeadsLeads privacy policy</a></nav>
+  <nav aria-label="Footer"><a href="https://github.com/KVRLabs">GitHub</a><a href="https://github.com/KVRLabs/BeadsLeadsAndroid/issues">BeadsLeads issues</a><a href="https://github.com/KVRLabs/gainy/issues">Gainy issues</a><a href="https://kvrlabs.github.io/BeadsLeadsAndroid/privacy/">BeadsLeads privacy policy</a></nav>
 </footer>
 <script src="tasks.js"></script>
 </body>
