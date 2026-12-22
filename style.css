@@ -13,14 +13,17 @@ a { color: inherit; text-underline-offset: .2em; }
 :focus-visible { outline: 3px solid var(--navy); outline-offset: 3px; border-radius: 6px; }
 .projects :focus-visible, footer :focus-visible { outline-color: var(--yellow); }
 .band { padding: clamp(3rem, 6vw, 5.5rem) max(1.25rem, (100vw - 76rem) / 2); }
-.skip { position: absolute; left: -99rem; }
-.skip:focus { left: 1rem; top: 1rem; z-index: 2; padding: .7rem 1rem; background: #fff; }
+.skip { position: absolute; inset-inline-start: 0; top: -99rem; }
+.skip:focus { inset-inline-start: 1rem; top: 1rem; z-index: 2; padding: .7rem 1rem; background: #fff; }
 
 header.band { padding-block: 1rem 0; }
 nav { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem 1.5rem; }
 nav a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; text-decoration: none; }
 nav a:hover { text-decoration: underline; }
-.home { gap: .6rem; margin-right: auto; font-size: 1.4rem; }
+.home { gap: .6rem; margin-inline-end: auto; font-size: 1.4rem; }
+
+.langs { display: flex; gap: 1rem; }
+.langs [aria-current] { text-decoration: underline; text-decoration-thickness: 3px; }
 
 .button { display: inline-flex; align-items: center; min-height: 52px; padding: .5rem 1.5rem; border: 3px solid var(--navy); border-radius: 1.1rem; background: var(--coral); box-shadow: 0 5px 0 var(--navy); color: var(--navy); font-size: 1.125rem; font-weight: 600; text-decoration: none; }
 .button.plain { background: #fff; }
@@ -36,6 +39,13 @@ nav a:hover { text-decoration: underline; }
 .app { fill: var(--navy); font: 600 18px Fredoka, system-ui, sans-serif; text-anchor: middle; }
 .app[text-anchor=start] { text-anchor: start; }
 .app.big { font-size: 28px; }
+
+/* Arabic: its own fonts; code and the drawing stay left to right. */
+:lang(ar) body { font-family: Figtree, "Noto Sans Arabic", system-ui, sans-serif; line-height: 1.75; }
+:lang(ar) :is(h1, h2, h3, h4, .button, .filter, summary, .labels, .app) { font-family: Fredoka, "Baloo Bhaijaan 2", system-ui, sans-serif; line-height: 1.3; }
+pre, code, .hero svg { direction: ltr; }
+code { unicode-bidi: isolate; }
+pre { text-align: left; }
 
 .projects { background: var(--navy); color: #fff; }
 .projects > p { margin-top: .8rem; font-size: 1.2rem; }
@@ -67,8 +77,8 @@ code { font: .92em/1.6 ui-monospace, Menlo, Consolas, monospace; overflow-wrap: 
 
 .steps { background: var(--sky); }
 ol { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 4rem; margin: 2rem 0 0; padding: 0; list-style: none; counter-reset: step; }
-ol li { position: relative; display: grid; gap: .6rem; align-content: start; padding: 0 0 2.2rem 4.2rem; counter-increment: step; }
-ol li::before { content: counter(step); position: absolute; left: 0; top: -.5rem; display: grid; place-items: center; width: 2.8rem; height: 2.8rem; border: 4px solid var(--navy); border-radius: 50%; background: radial-gradient(circle at 35% 28%, #fff 8%, #ffb0a8 10%, var(--coral) 75%); font: 600 1.25rem Fredoka, system-ui, sans-serif; }
+ol li { position: relative; display: grid; gap: .6rem; align-content: start; padding-bottom: 2.2rem; padding-inline-start: 4.2rem; counter-increment: step; }
+ol li::before { content: counter(step); position: absolute; inset-inline-start: 0; top: -.5rem; display: grid; place-items: center; width: 2.8rem; height: 2.8rem; border: 4px solid var(--navy); border-radius: 50%; background: radial-gradient(circle at 35% 28%, #fff 8%, #ffb0a8 10%, var(--coral) 75%); font: 600 1.25rem Fredoka, system-ui, sans-serif; }
 pre { margin: 0; padding: 1rem 1.2rem; overflow-x: auto; border-radius: 1rem; background: var(--deep); color: #fff; }
 pre code { overflow-wrap: normal; }
 
